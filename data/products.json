@@ -1,0 +1,178 @@
+[
+  {
+    "id": "swt-001",
+    "category": "Sweets",
+    "name": "Classic Chocolate Fudge",
+    "description": "Rich chocolate fudge made with premium cocoa for a melt-in-your-mouth experience.",
+    "price_usd": 12.99,
+    "weight": "250g",
+    "ingredients": ["sugar", "cocoa", "butter", "milk", "vanilla extract"],
+    "nutrition": {"calories": 320, "fat_g": 18, "carbs_g": 36, "protein_g": 4},
+    "image": "images/products/sweets/chocolate-fudge.avif"
+  },
+  {
+    "id": "swt-002",
+    "category": "Sweets",
+    "name": "Gold Dusted Truffles",
+    "description": "Luxurious dark chocolate truffles adorned with edible gold dust.",
+    "price_usd": 18.50,
+    "weight": "150g",
+    "ingredients": ["dark chocolate", "heavy cream", "cocoa powder", "edible gold dust"],
+    "nutrition": {"calories": 400, "fat_g": 25, "carbs_g": 30, "protein_g": 5},
+    "image": "images/products/sweets/gold-truffles.avif"
+  },
+  {
+    "id": "swt-003",
+    "category": "Sweets",
+    "name": "Sea Salt Caramel Chews",
+    "description": "Soft, buttery caramel dusted with flakes of sea salt.",
+    "price_usd": 10.99,
+    "weight": "200g",
+    "ingredients": ["sugar", "corn syrup", "heavy cream", "butter", "sea salt"],
+    "nutrition": {"calories": 280, "fat_g": 12, "carbs_g": 40, "protein_g": 1},
+    "image": "images/products/sweets/sea-salt-caramel.avif"
+  },
+  {
+    "id": "swt-004",
+    "category": "Sweets",
+    "name": "Pistachio Nougat",
+    "description": "Traditional chewy honey nougat packed with roasted pistachios.",
+    "price_usd": 14.99,
+    "weight": "250g",
+    "ingredients": ["honey", "sugar", "egg whites", "pistachios", "almonds"],
+    "nutrition": {"calories": 340, "fat_g": 16, "carbs_g": 42, "protein_g": 6},
+    "image": "images/products/sweets/pistachio-nougat.avif"
+  },
+  {
+    "id": "swt-005",
+    "category": "Sweets",
+    "name": "Dark Chocolate Bark with Berries",
+    "description": "70% dark chocolate bark topped with freeze-dried raspberries and strawberries.",
+    "price_usd": 15.00,
+    "weight": "200g",
+    "ingredients": ["dark chocolate", "freeze-dried strawberries", "freeze-dried raspberries"],
+    "nutrition": {"calories": 250, "fat_g": 18, "carbs_g": 20, "protein_g": 3},
+    "image": "images/products/sweets/berry-chocolate-bark.avif"
+  },
+  {
+    "id": "bak-001",
+    "category": "Bakery",
+    "name": "Artisan Sourdough Loaf",
+    "description": "Crispy crust and chewy crumb, naturally leavened over 48 hours.",
+    "price_usd": 9.50,
+    "weight": "800g",
+    "ingredients": ["wheat flour", "water", "salt", "sourdough starter"],
+    "nutrition": {"calories": 210, "fat_g": 1, "carbs_g": 42, "protein_g": 8},
+    "image": "images/products/bakery/sourdough-loaf.avif"
+  },
+  {
+    "id": "bak-002",
+    "category": "Bakery",
+    "name": "Classic Butter Croissant",
+    "description": "Flaky, buttery perfection baked fresh every morning.",
+    "price_usd": 4.50,
+    "weight": "80g",
+    "ingredients": ["wheat flour", "butter", "milk", "sugar", "salt", "yeast"],
+    "nutrition": {"calories": 350, "fat_g": 20, "carbs_g": 35, "protein_g": 6},
+    "image": "images/products/bakery/butter-croissant.avif"
+  },
+  {
+    "id": "bak-003",
+    "category": "Bakery",
+    "name": "Chocolate Escargot",
+    "description": "A spiraled pastry filled with pastry cream and chocolate chips.",
+    "price_usd": 5.50,
+    "weight": "110g",
+    "ingredients": ["croissant dough", "pastry cream", "dark chocolate chips"],
+    "nutrition": {"calories": 420, "fat_g": 24, "carbs_g": 44, "protein_g": 7},
+    "image": "images/products/bakery/chocolate-escargot.avif"
+  },
+  {
+    "id": "bak-004",
+    "category": "Bakery",
+    "name": "Rye & Walnut Bread",
+    "description": "Dense and nutritious, packed with toasted walnuts.",
+    "price_usd": 11.00,
+    "weight": "700g",
+    "ingredients": ["rye flour", "wheat flour", "water", "walnuts", "salt", "yeast"],
+    "nutrition": {"calories": 260, "fat_g": 8, "carbs_g": 38, "protein_g": 9},
+    "image": "images/products/bakery/rye-walnut.avif"
+  },
+  {
+    "id": "bak-005",
+    "category": "Bakery",
+    "name": "Raspberry Danishes",
+    "description": "Flaky pastry cups with a sweet cream cheese and fresh raspberry filling.",
+    "price_usd": 6.00,
+    "weight": "120g",
+    "ingredients": ["pastry dough", "cream cheese", "raspberries", "sugar", "vanilla"],
+    "nutrition": {"calories": 380, "fat_g": 22, "carbs_g": 40, "protein_g": 5},
+    "image": "images/products/bakery/raspberry-danish.avif"
+  },
+  {
+    "id": "bak-006",
+    "category": "Bakery",
+    "name": "Double Chocolate Muffin",
+    "description": "Moist, decadent black cocoa muffin filled with chocolate chunks.",
+    "price_usd": 4.80,
+    "weight": "150g",
+    "ingredients": ["flour", "sugar", "butter", "eggs", "cocoa powder", "chocolate chunks"],
+    "nutrition": {"calories": 450, "fat_g": 24, "carbs_g": 54, "protein_g": 6},
+    "image": "images/products/bakery/double-chocolate-muffin.avif"
+  },
+  {
+    "id": "hmp-001",
+    "category": "Gift Hampers",
+    "name": "The London Signature Box",
+    "description": "An exquisite collection of our best-selling chocolates, truffles, and a bottle of non-alcoholic sparkling cider.",
+    "price_usd": 85.00,
+    "weight": "1.5kg",
+    "ingredients": ["assorted chocolates", "fudge", "sparkling cider"],
+    "nutrition": {"calories": 3500, "fat_g": 180, "carbs_g": 400, "protein_g": 40},
+    "image": "images/products/hampers/signature-box.avif"
+  },
+  {
+    "id": "hmp-002",
+    "category": "Gift Hampers",
+    "name": "Baker's Dozen Morning Box",
+    "description": "A delightful basket filled with freshly baked croissants, pain au chocolat, and artisan jams.",
+    "price_usd": 55.00,
+    "weight": "1kg",
+    "ingredients": ["croissants", "pain au chocolat", "strawberry jam", "apricot jam"],
+    "nutrition": {"calories": 4200, "fat_g": 220, "carbs_g": 480, "protein_g": 60},
+    "image": "images/products/hampers/morning-box.avif"
+  },
+  {
+    "id": "hmp-003",
+    "category": "Gift Hampers",
+    "name": "The Golden Anniversary Tier",
+    "description": "A 3-tier box featuring gold-dusted truffles, premium nougat, and gourmet coffee beans.",
+    "price_usd": 120.00,
+    "weight": "2kg",
+    "ingredients": ["gold truffles", "nougat", "caramels", "coffee beans"],
+    "nutrition": {"calories": 4800, "fat_g": 250, "carbs_g": 550, "protein_g": 70},
+    "image": "images/products/hampers/golden-anniversary.avif"
+  },
+  {
+    "id": "hmp-004",
+    "category": "Gift Hampers",
+    "name": "Afternoon Tea Collection",
+    "description": "Perfect for high tea: English breakfast tea, buttery scones, clotted cream, and macarons.",
+    "price_usd": 75.00,
+    "weight": "1.2kg",
+    "ingredients": ["tea", "scones", "cream", "jam", "macarons"],
+    "nutrition": {"calories": 2800, "fat_g": 140, "carbs_g": 350, "protein_g": 35},
+    "image": "images/products/hampers/afternoon-tea.avif"
+  },
+  {
+    "id": "hmp-005",
+    "category": "Gift Hampers",
+    "name": "Vegan Delights Hamper",
+    "description": "A conscious collection of oat milk chocolate, vegan cookies, and fruit jellies.",
+    "price_usd": 65.00,
+    "weight": "1.1kg",
+    "ingredients": ["oat milk chocolate", "vegan cookies", "fruit jellies"],
+    "nutrition": {"calories": 2400, "fat_g": 110, "carbs_g": 320, "protein_g": 25},
+    "image": "images/products/hampers/vegan-delights.avif"
+  }
+]

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the story of London Bakers and Sweets, our past events, and upcoming schedule.">
+    <title>About Us - London Bakers and Sweets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--color-accent);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+            box-sizing: border-box;
+        }
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--color-bg-light);
+            border: 4px solid var(--color-primary);
+            top: 20px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+        .left { left: 0; }
+        .right { left: 50%; }
+        .right::after { left: -10px; }
+        .timeline-content {
+            padding: 1.5rem;
+            background-color: var(--color-white);
+            position: relative;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-sm);
+        }
+        @media screen and (max-width: 768px) {
+            .timeline::after { left: 31px; }
+            .timeline-item { width: 100%; padding-left: 70px; padding-right: 25px; }
+            .timeline-item::after { left: 21px; }
+            .left::after, .right::after { left: 21px; }
+            .right { left: 0; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">London <span>Bakers</span></a>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About Us</a>
+                <a href="products-sweets.html" class="nav-link">Sweets</a>
+                <a href="products-bakery.html" class="nav-link">Bakery</a>
+                <a href="gift-hampers.html" class="nav-link">Gift Hampers</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="cart-btn" aria-label="Open Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" aria-label="Toggle Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div style="background-color: var(--color-secondary); padding: 4rem 0; text-align: center; color: var(--color-bg-light);">
+        <h1 style="font-family: var(--font-heading); font-size: 3rem; margin-bottom: 1rem; color: var(--color-accent);">Our Story</h1>
+        <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto; color: #eee;">Tradition, Passion, and the Pursuit of Perfection.</p>
+    </div>
+
+    <section class="section">
+        <div class="container" style="display: flex; flex-wrap: wrap; gap: 3rem; align-items: center;">
+            <div style="flex: 1; min-width: 300px;">
+                <h2 style="font-family: var(--font-heading); margin-bottom: 1rem;">A Legacy of Baking</h2>
+                <p style="margin-bottom: 1rem; color: var(--color-text-muted);">Founded in 1998, London Bakers and Sweets began as a small family-owned patisserie in the heart of the city. We started with a simple belief: that baking is an art form best shared.</p>
+                <p style="margin-bottom: 1rem; color: var(--color-text-muted);">Over the decades, we have expanding our horizons, mastering not just traditional British baking, but also fine chocolatier practices sourced from the best Swiss and Belgian techniques.</p>
+                <p style="color: var(--color-text-muted);">Today, we handcraft every single truffle and loaf with the same dedication and love as our founders did twenty-five years ago.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px;">
+                <img src="images/gallery/hero-bg.jpg" alt="Bakery history" style="border-radius: var(--radius-lg); box-shadow: var(--shadow-sm);">
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-bg-alt">
+        <div class="container">
+            <h2 class="section-title">Events & Timeline</h2>
+            <div class="timeline" style="margin-top: 3rem;">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--color-primary);">1998 - The Beginning</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.9rem;">The original store opens on Baker Street, serving fresh loaves and simple pastries.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--color-primary);">2005 - The Chocolate Expansion</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.9rem;">We introduced our signature line of gold-dusted truffles, which quickly became a local sensation.</p>
+                    </div>
+                </div>
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--color-primary);">2012 - Award Winning Sourdough</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.9rem;">Our 48-hour artisan sourdough loaf wins the National Bread Competition.</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3 style="color: var(--color-accent); font-weight: bold;">Upcoming - Summer Festival 2026</h3>
+                        <p style="color: var(--color-text-muted); font-size: 0.9rem;">Join us for an open-air tasting event featuring our newest vegan delights and summer patisserie collection.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">London Bakers & Sweets</div>
+                    <p style="color: #ccc; margin-bottom: 1rem; font-size: 0.9rem;">Elevating the art of baking and chocolate making in London since 1998.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <a href="about.html" class="footer-link">About Us</a>
+                    <a href="products-sweets.html" class="footer-link">Sweets</a>
+                    <a href="products-bakery.html" class="footer-link">Bakery</a>
+                    <a href="gift-hampers.html" class="footer-link">Gift Hampers</a>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <p style="color: #ccc; margin-bottom: 0.5rem; font-size: 0.9rem;">124 Baker Street, London, W1U 6TY</p>
+                    <p style="color: #ccc; margin-bottom: 0.5rem; font-size: 0.9rem;">Phone: +44 20 7946 0958</p>
+                    <a href="mailto:info@londonbakers.co.uk" style="color: var(--color-accent);">info@londonbakers.co.uk</a>
+                </div>
+            </div>
+            <div class="footer-bottom">&copy; 2026 London Bakers and Sweets. All Rights Reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Cart Overlay & Drawer -->
+    <div class="cart-overlay"></div>
+    <div class="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Selection</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items-container"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total:</span><span id="cart-total-amount">$0.00</span></div>
+            <button id="checkout-btn" class="btn btn-primary btn-block">Proceed to Checkout</button>
+        </div>
+    </div>
+    
+    <div class="checkout-modal">
+        <div class="checkout-form" style="display: block;">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;"><h2 style="font-family: var(--font-heading);">Checkout details</h2><button class="close-checkout" style="background: none; border: none; font-size: 1.5rem; cursor: pointer;">&times;</button></div>
+            <form id="actual-checkout-form">
+                <div class="form-group"><label>Full Name</label><input type="text" required></div><div class="form-group"><label>Email Address</label><input type="email" required></div><div class="form-group"><label>Shipping Address</label><input type="text" required></div>
+                <div class="form-group"><label>Payment Method</label><select><option>Credit/Debit Card (Simulation)</option></select></div>
+                <div style="margin-top: 2rem;"><button type="submit" class="btn btn-accent btn-block">Place Order</button></div>
+            </form>
+        </div>
+        <div class="checkout-success">
+            <div class="success-icon">✓</div><h2 style="margin-bottom: 1rem; color: #28a745;">Order Confirmed!</h2>
+            <p style="color: var(--color-text-muted); margin-bottom: 2rem;">Thank you for your purchase.</p>
+            <button class="btn btn-primary return-home-btn">Return to Home</button>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
